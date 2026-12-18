@@ -1,6 +1,6 @@
-# plugins
+# gpt-plugins
 
-`rning/plugins` 是 Codex 插件市场，市场名称为 `rning`。当前提供 Cortex、Cortex SE 工程开发流程插件，以及 Pixelwright 像素素材制作插件。
+`charlesbases/gpt-plugins` 是 Codex 插件市场，市场名称为 `rning`。当前提供 Cortex、Cortex SE 工程开发流程插件，以及 Pixelwright 像素素材制作插件。
 
 ## 目录结构
 
@@ -39,7 +39,7 @@
 注册市场：
 
 ```bash
-codex plugin marketplace add rning/plugins
+codex plugin marketplace add charlesbases/gpt-plugins
 ```
 
 按需要安装插件：
